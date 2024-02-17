@@ -121,13 +121,3 @@ module.exports = {
         },
     ],
 };
-
-// module.exports = {
-//     // other webpack configurations...
-//     resolve: {
-//         alias: {
-//             // Redirect the flowbite/src/ paths to flowbite/lib/esm/
-//             'flowbite/src': 'flowbite/lib/esm'
-//         }
-//     }
-// };
